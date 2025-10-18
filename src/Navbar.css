@@ -1,0 +1,124 @@
+/* === Modern Responsive Navbar === */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid #2979ff;
+  box-shadow: 0 4px 12px rgba(43, 109, 126, 0.15);
+  padding: 12px 32px;
+  font-family: "Poppins", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* --- Logo --- */
+.navbar-logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #2b6d7e;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s ease;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.05);
+}
+
+/* --- Search Bar --- */
+.navbar-search {
+  flex: 1;
+  max-width: 400px;
+  padding: 10px 14px;
+  margin: 0 20px;
+  font-size: 1rem;
+  border: 1.5px solid #b0bec5;
+  border-radius: 8px;
+  background: #fff;
+  transition: all 0.25s ease;
+}
+
+.navbar-search:focus {
+  border-color: #2979ff;
+  box-shadow: 0 0 6px rgba(41, 121, 255, 0.25);
+  outline: none;
+}
+
+/* --- Links --- */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-link {
+  color: #2b6d7e;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.navbar-link:hover {
+  background: linear-gradient(90deg, #2979ff 0%, #2b6d7e 100%);
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(41, 121, 255, 0.25);
+}
+
+/* --- Active Link --- */
+.navbar-link.active {
+  background: #2b6d7e;
+  color: #fff;
+}
+
+/* --- Responsive Navbar --- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  .navbar-search {
+    flex: 1 0 100%;
+    margin: 10px 0;
+  }
+
+  .navbar-links {
+    flex: 1 0 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 20px;
+  }
+
+  .navbar-logo {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+
+  .navbar-links {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .navbar-link {
+    font-size: 0.95rem;
+    padding: 6px 10px;
+  }
+}

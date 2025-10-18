@@ -1,0 +1,34 @@
+.logout-panel {
+  text-align: center;
+  padding: 12px 0 0 0;
+}
+
+.logout-panel__user {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #2b6d7e;
+  background: #e8f5e9;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.logout-panel__btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #e53935 0%, #d32f2f 100%);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(213, 33, 33, 0.12);
+  transition: all 0.18s ease;
+}
+
+.logout-panel__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(213, 33, 33, 0.18);
+}
